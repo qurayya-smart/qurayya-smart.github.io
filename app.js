@@ -3733,7 +3733,7 @@ function initApp() {
     initMobileBackNavigation();
     initCitadelPullToRefresh();
     restoreStaffSessionOnBoot();
-    const CURRENT_APP_VER = '1.0.0';
+    const CURRENT_APP_VER = '1.0.1';
     if (localStorage.getItem('qurayya_app_ver') !== CURRENT_APP_VER) {
         localStorage.setItem('qurayya_app_ver', CURRENT_APP_VER);
         if ('caches' in window) caches.keys().then(ks => ks.forEach(k => { if (!k.includes(CURRENT_APP_VER) && k !== 'qurayya-fonts-v1') caches.delete(k); })).catch(() => {});

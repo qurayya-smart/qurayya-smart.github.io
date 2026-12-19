@@ -1,8 +1,8 @@
-const CACHE_NAME = 'qurayya-smart-v1.0.0-secure';
+const CACHE_NAME = 'qurayya-smart-v1.0.1-secure';
 const FONT_CACHE = 'qurayya-fonts-v1';
 const FIREBASE_DB_URL = 'https://qurayya-smart-default-rtdb.firebaseio.com';
 const VAPID_PUBLIC_KEY = 'BBsnO09I20YqCX8HvgkLBmP8cb3d6ygsxaWkEmIEQ4deXWCRQKkrrtt50Y7QP4Ucu_e1hckLGKP7qHEZCFAAKa8';
-const ASSETS = ['./', './index.html', './tailwind.min.css?v=1.0.0', './styles.css?v=1.0.0', './app.js?v=1.0.0', './manifest.json', './icon-192.png?v=1.0.0', './icon-192.png', './icon-512.png', './icon-192-maskable.png', './icon-512-maskable.png', './favicon.png?v=1.0.0', './apple-touch-icon.png?v=1.0.0'];
+const ASSETS = ['./', './index.html', './tailwind.min.css?v=1.0.1', './styles.css?v=1.0.1', './app.js?v=1.0.1', './manifest.json', './icon-192.png?v=1.0.1', './icon-192.png', './icon-512.png', './icon-192-maskable.png', './icon-512-maskable.png', './favicon.png?v=1.0.1', './apple-touch-icon.png?v=1.0.1'];
 
 function urlBase64ToUint8ArraySW(base64String) {
   const padding = '='.repeat((4 - base64String.length % 4) % 4);
