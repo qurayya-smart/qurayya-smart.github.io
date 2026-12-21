@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qurayya-smart.github.io/sitemap.xml

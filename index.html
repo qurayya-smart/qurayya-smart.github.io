@@ -8,13 +8,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes"/>
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
     <meta name="apple-mobile-web-app-title" content="القريّا الذكي"/>
-    <link rel="icon" type="image/png" href="./favicon.png?v=1.0.5"/>
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=1.0.5"/>
+    <link rel="icon" type="image/png" href="./favicon.png?v=1.0.6"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=1.0.6"/>
     <title>القريّا الذكي - دليلك اليومي لخدمات المدينة</title>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet"/>
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@24,400,0..1&icon_names=ac_unit,account_balance,add,add_a_photo,add_photo_alternate,article,auto_awesome,calculate,call,campaign,castle,chat,chat_bubble,check,chevron_left,chevron_right,close,cloud,cloud_off,cloud_sync,contacts,dark_mode,delete,devices,directions_bus,download,edit,emergency,expand_less,expand_more,favorite,flag,flash_on,foggy,forum,grid_view,handshake,handyman,home,install_mobile,light_mode,local_offer,local_pharmacy,local_taxi,location_on,mail,new_releases,notifications,notifications_active,open_in_new,partly_cloudy_day,pause_circle,payments,person,play_circle,push_pin,rainy,replay,satellite_alt,sell,send,share,shield_person,shopping_bag,storefront,thumb_up,thunderstorm,visibility,visibility_off,water_drop,waving_hand,wb_sunny&display=swap" rel="stylesheet"/>
     <script>if(document.fonts&&document.fonts.load){document.fonts.load('24px "Material Symbols Outlined"').then(function(){document.documentElement.classList.add('icons-ready');}).catch(function(){document.documentElement.classList.add('icons-ready');});setTimeout(function(){if(document.fonts.check('24px "Material Symbols Outlined"'))document.documentElement.classList.add('icons-ready');},2500);}else{document.documentElement.classList.add('icons-ready');}</script>
     <meta name="description" content="القريّا الذكي — دليلك المجاني لخدمات بلدة القريّا: الصيدليات المناوبة، الأطباء، التمريض، المواصلات، نبض المدينة اليومي، وسوق الأهالي."/>
     <meta property="og:type" content="website"/>
@@ -27,17 +27,19 @@
     <meta name="twitter:title" content="القريّا الذكي — دليلك اليومي لخدمات بلدة القريّا"/>
     <meta name="twitter:description" content="دليل الخدمات، الصيدليات المناوبة، الأطباء، المواصلات، وعروض أهالي القريّا."/>
     <meta name="twitter:image" content="https://qurayya-smart.github.io/icon-512.png"/>
+    <link rel="canonical" href="https://qurayya-smart.github.io/"/>
     <link rel="manifest" href="./manifest.json"/>
-    <link rel="stylesheet" href="./tailwind.min.css?v=1.0.5"/>
-    <link rel="stylesheet" href="./styles.css?v=1.0.5"/>
+    <link rel="stylesheet" href="./tailwind.min.css?v=1.0.6"/>
+    <link rel="stylesheet" href="./styles.css?v=1.0.6"/>
 </head>
 <body>
+    <noscript><div style="padding:16px;text-align:center;background:#071636;color:#eff6ff;font-weight:700;">يرجى تفعيل جافاسكربت لتشغيل تطبيق القريّا الذكي بشكل كامل.</div></noscript>
     <div id="toast-container" class="fixed top-20 left-1/2 -translate-x-1/2 z-[100] flex flex-col gap-2 w-[92%] max-w-md pointer-events-none"></div>
     <header class="bg-white/90 dark:bg-[#0d1815]/90 backdrop-blur-xl fixed top-0 inset-x-0 z-40 shadow-sm h-16 border-b border-emerald-500/15">
         <div class="w-full max-w-lg mx-auto h-full flex flex-row-reverse justify-between items-center gap-2 px-3 sm:px-4">
             <div class="flex items-center gap-2 min-w-0">
-                <div class="text-left min-w-0"><div class="flex items-center gap-1 justify-end flex-nowrap"><span id="admin-status-chip" class="hidden shrink-0 text-[9px] sm:text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 sm:px-2 py-0.5 rounded-full font-bold whitespace-nowrap">👑 المالك</span><span id="header-title" class="font-extrabold tracking-tight text-deep-forest dark:text-emerald-50 text-base sm:text-lg truncate">القريّا الذكي</span></div><p class="text-[10px] text-slate-400 -mt-0.5 truncate">دليلك اليومي لخدمات المدينة</p></div>
-                <div onclick="handleSecretLogoTap()" class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-full border-2 border-emerald-accent shadow-sm bg-deep-forest flex items-center justify-center cursor-pointer active:scale-90 transition-transform relative select-none"><img src="./icon-192.png?v=1.0.5" alt="القريّا الذكي" class="w-full h-full object-cover rounded-full"/><span id="header-pending-dot" class="hidden absolute -top-0.5 -right-0.5 w-3 h-3 bg-amber-400 border-2 border-white rounded-full"></span></div>
+                <div class="text-left min-w-0"><div class="flex items-center gap-1 justify-end flex-nowrap"><span id="admin-status-chip" class="hidden shrink-0 text-[9px] sm:text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 sm:px-2 py-0.5 rounded-full font-bold whitespace-nowrap">👑 المالك</span><h1 id="header-title" class="font-extrabold tracking-tight text-deep-forest dark:text-emerald-50 text-base sm:text-lg truncate">القريّا الذكي</h1></div><p class="text-[10px] text-slate-400 -mt-0.5 truncate">دليلك اليومي لخدمات المدينة</p></div>
+                <div onclick="handleSecretLogoTap()" class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-full border-2 border-emerald-accent shadow-sm bg-deep-forest flex items-center justify-center cursor-pointer active:scale-90 transition-transform relative select-none"><img src="./icon-192.png?v=1.0.6" alt="القريّا الذكي" class="w-full h-full object-cover rounded-full"/><span id="header-pending-dot" class="hidden absolute -top-0.5 -right-0.5 w-3 h-3 bg-amber-400 border-2 border-white rounded-full"></span></div>
             </div>
             <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
                 <button onclick="toggleDarkMode()" title="الوضع الليلي" class="w-8 h-8 sm:w-9 sm:h-9 shrink-0 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 flex items-center justify-center"><span id="dark-mode-icon" class="material-symbols-outlined text-[18px] sm:text-[19px]">dark_mode</span></button>
@@ -133,7 +135,7 @@
                         <div id="fx-partner-bar" class="mt-2.5 pt-2 border-t border-white/10 flex items-center justify-between gap-2 text-[10px]">
                             <div class="flex items-center gap-1.5 min-w-0">
                                 <img id="fx-partner-logo" src="./icon-192.png" alt="شعار شريك الصرافة" class="w-7 h-7 rounded-full object-cover border border-amber-500/40 shrink-0"/>
-                                <span id="fx-partner-label" class="font-extrabold text-amber-300 truncate">✓ معتمد من منيار إكستشينج</span>
+                                <span id="fx-partner-label" class="font-extrabold text-amber-300 truncate">✓ معتمد من شريك الصرافة</span>
                             </div>
                             <span class="text-gray-300 shrink-0">السعر اليومي</span>
                         </div>
@@ -209,7 +211,7 @@
                 <div onclick="openSectionModal('directory', 'معلم صحية / كهربائي / صيانة أجهزة')" class="emerald-card p-3.5 sm:p-4 rounded-3xl cursor-pointer flex flex-col justify-between gap-2 min-h-[8.5rem]"><div class="flex justify-between items-start gap-1"><div class="bg-orange-500/15 text-orange-600 w-9 h-9 sm:w-10 sm:h-10 rounded-2xl flex items-center justify-center shrink-0"><span class="material-symbols-outlined">handyman</span></div><span class="text-[10px] bg-orange-500/15 text-orange-700 dark:text-orange-300 font-bold px-2 py-0.5 rounded-full h-fit whitespace-nowrap">فوري</span></div><div class="min-w-0"><h4 class="font-extrabold text-xs sm:text-sm leading-snug">بدي معلم الآن</h4><p class="text-[11px] text-slate-500 mt-0.5">صحية، كهرباء، طاقة شمسية</p></div></div>
                 <div onclick="openSectionModal('jobs')" class="emerald-card p-3.5 sm:p-4 rounded-3xl cursor-pointer flex flex-col justify-between gap-2 min-h-[8.5rem]"><div class="flex justify-between items-start gap-1"><div class="bg-indigo-500/15 text-indigo-600 w-9 h-9 sm:w-10 sm:h-10 rounded-2xl flex items-center justify-center shrink-0"><span class="material-symbols-outlined">campaign</span></div><span id="badge-count-jobs" class="text-[10px] bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 font-bold px-2 py-0.5 rounded-full h-fit whitespace-nowrap">1 فرص</span></div><div class="min-w-0"><h4 class="font-extrabold text-xs sm:text-sm leading-snug">الوظائف والتعليم</h4><p class="text-[11px] text-slate-500 mt-0.5">دورات، عمل، وعقارات</p></div></div>
                 <div onclick="openSectionModal('initiatives')" class="emerald-card p-3.5 sm:p-4 rounded-3xl cursor-pointer flex flex-col justify-between gap-2 min-h-[8.5rem]"><div class="flex justify-between items-start gap-1"><div class="bg-emerald-500/15 text-emerald-600 w-9 h-9 sm:w-10 sm:h-10 rounded-2xl flex items-center justify-center shrink-0"><span class="material-symbols-outlined">handshake</span></div><span id="badge-count-initiatives" class="text-[10px] bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold px-2 py-0.5 rounded-full h-fit whitespace-nowrap">1 مبادرات</span></div><div class="min-w-0"><h4 class="font-extrabold text-xs sm:text-sm leading-snug">المبادرات والتكافل</h4><p class="text-[11px] text-slate-500 mt-0.5">دواء، دم، وتكافل أهالي</p></div></div>
-                <div onclick="openSectionModal('history')" class="col-span-2 emerald-hero text-white p-4 sm:p-5 rounded-3xl shadow-lg cursor-pointer flex justify-between items-center gap-3"><div class="min-w-0"><span class="bg-emerald-500/20 text-emerald-300 text-[10px] px-2.5 py-1 rounded-full font-bold">هوية وتاريخ</span><h3 class="text-sm sm:text-base font-extrabold mt-2">عن القريّا الضريح والتاريخ</h3><p class="text-xs text-gray-300 mt-0.5">تاريخ القلعة الأيوبية والمئذنة ومعالم حاضرة جبل العرب</p></div><span class="material-symbols-outlined text-emerald-400 text-4xl shrink-0">castle</span></div>
+                <div onclick="openSectionModal('history')" class="col-span-2 emerald-hero text-white p-4 sm:p-5 rounded-3xl shadow-lg cursor-pointer flex justify-between items-center gap-3"><div class="min-w-0"><span class="bg-emerald-500/20 text-emerald-300 text-[10px] px-2.5 py-1 rounded-full font-bold">هوية وتاريخ</span><h3 class="text-sm sm:text-base font-extrabold mt-2">عن القريّا الضريح والتاريخ</h3><p class="text-xs text-gray-300 mt-0.5">تاريخ ضريح القائد سلطان باشا الأطرش ومعالم بلدة القريّا</p></div><span class="material-symbols-outlined text-emerald-400 text-4xl shrink-0">castle</span></div>
             </div>
 
             <div class="emerald-card rounded-3xl p-4 mt-4 border border-emerald-500/20"><div class="flex items-center justify-between mb-2.5"><span class="text-xs font-extrabold flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-500 text-[18px]">forum</span>تابع وتواصل مع القريّا الذكي</span><span class="text-[10px] text-slate-400">القنوات الرسمية</span></div><div class="grid grid-cols-2 gap-2.5"><a href="https://t.me/qurayya_smart" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-2xl bg-sky-500/15 hover:bg-sky-500/25 text-sky-700 dark:text-sky-300 border border-sky-500/30 font-extrabold text-xs transition"><span class="material-symbols-outlined text-[18px]">send</span><span>قناة تليغرام</span></a><a href="https://qurayya-smart.github.io" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-2xl bg-blue-600/15 hover:bg-blue-600/25 text-blue-700 dark:text-blue-300 border border-blue-500/30 font-extrabold text-xs transition"><span class="material-symbols-outlined text-[18px]">thumb_up</span><span>صفحة فيسبوك</span></a></div></div>
@@ -389,6 +391,6 @@
             <button onclick="switchTab('offline', 4)" class="nav-pill-btn flex flex-col items-center justify-center h-full"><span class="material-symbols-outlined nav-icon text-[22px]">flash_on</span><span class="text-[10px] font-bold mt-0.5">طوارئ</span></button>
         </nav>
     </div>
-    <script src="./app.js?v=1.0.5" defer></script>
+    <script src="./app.js?v=1.0.6" defer></script>
 </body>
 </html>
