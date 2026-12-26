@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.qurayya_smart.twa",
+        "sha256_cert_fingerprints": ["79:B2:81:79:30:EB:98:E6:98:CD:B1:4C:C8:FB:F2:17:7C:E2:E2:66:09:0B:F8:2A:B7:52:C1:20:CD:F8:3D:44"]
+      }
+    }]
